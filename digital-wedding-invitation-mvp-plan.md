@@ -5,7 +5,7 @@
 **Architecture:** Next.js frontend + Python FastAPI backend + PostgreSQL  
 **Initial market:** Cambodia  
 **Plans:** Normal and Pro  
-**Status:** Agreed plan, in progress. Last updated 2026-10-19. Backend is built; frontend has not started. See Section 16 for progress and Section 17 for open decisions.
+**Status:** Agreed plan, in progress. Last updated 2026-10-19. Backend is built; frontend scaffold is written but not yet run. See Section 16 for progress and Section 17 for open decisions.
 
 ---
 
@@ -494,13 +494,13 @@ This is a suggested structure. Create folders when they are needed; do not build
 ### Phase 1 — Foundation
 
 - [x] Create the repository and `frontend/` and `backend/` folders. *(Folders and `.gitignore` exist. Git history not checked.)*
-- [ ] Set up Next.js, TypeScript, and Tailwind CSS in `frontend/`.
+- [ ] Set up Next.js, TypeScript, and Tailwind CSS in `frontend/`. *(Files written by hand: config, layout, design tokens, UI components. Tick it after `npm install` and `npm run dev` work.)*
 - [x] Set up Python virtual environment and FastAPI in `backend/`.
 - [x] Configure PostgreSQL connection and environment variables.
 - [x] Set up SQLAlchemy models and Alembic migrations.
 - [x] Add a health-check endpoint, such as `/api/v1/health`.
-- [ ] Connect the frontend to the backend API.
-- [x] Build secure Super Admin authentication and protect admin APIs. *(Backend done. The admin login page is not built.)*
+- [ ] Connect the frontend to the backend API. *(API client, same-origin proxy and an admin sign-in and stats screen are written. Tick it after signing in works.)*
+- [x] Build secure Super Admin authentication and protect admin APIs. *(Backend done. A basic sign-in screen is written in the frontend but not yet run.)*
 
 ### Phase 2 — Templates and Wedding Data
 
@@ -591,8 +591,8 @@ Updated 2026-10-19.
 |---|---|---|
 | Backend foundation (config, database, models, Alembic) | Done | |
 | Backend APIs | Done | Automated tests are in `backend/tests`. The last recorded run had one failing test, caused by SQLite dropping time zones inside the test itself. The test was fixed on 2026-10-19; run `pytest` again to confirm. |
-| README | Done for the backend | The frontend section is a placeholder until the frontend exists. |
-| Frontend scaffold and design system | Not started | `frontend/` has empty folders only. Needs the design brief in Section 17.5. |
+| README | Done | Covers backend and frontend setup. |
+| Frontend scaffold and design system | Written, not yet run | Next.js, Tailwind, admin design tokens, base components, API client, and an admin sign-in and stats screen. Run `npm install` then `npm run dev` to confirm. Design notes are in `frontend/DESIGN.md`. Template styles still need Section 17.5. |
 | Admin screens | Not started | Login, dashboard, weddings, guests, templates. |
 | Public invitation pages and first templates | Not started | `/w/[slug]` and `/g/[token]`. |
 | Launch work (Phase 5) | Not started | |
@@ -612,12 +612,12 @@ These items were missing or undecided in the original plan. Each one says what i
 - **Gap:** the admin session is a `SameSite=lax` cookie. That works on `localhost`. In production it is not sent if the frontend and API are on unrelated domains, for example one host for Next.js and another for FastAPI.
 - **Option A:** put both under one parent domain, such as `app.example.com` and `api.example.com`, and set the cookie accordingly.
 - **Option B:** let Next.js forward `/api/v1/*` to the backend, so the browser only talks to one origin. Cookies are then first-party and CORS is no longer needed.
-- **Proposed:** Option B, because it has the fewest moving parts. Needs a decision before the frontend is wired to the API.
+- **Default chosen:** Option B, because it has the fewest moving parts. It is set up in `frontend/next.config.mjs`. Change it if you prefer Option A.
 
 ### 17.3 Settings page
 
 - **Gap:** Section 4 lists plan limits, default language and publishing defaults, but no endpoint or screen exists.
-- **Proposed:** leave the settings page out of the first release. Change prices and guest limits directly in the `plans` table, and revisit when it becomes a real chore.
+- **Default chosen:** leave the settings page out of the first release. Change prices and guest limits directly in the `plans` table, and revisit when it becomes a real chore.
 
 ### 17.4 Invitation content and language rules
 
@@ -642,6 +642,7 @@ The wedding `language` is `km`, `en` or `bilingual`.
 - **Needed before building the templates:** a short brief with a name and mood for each template (Traditional, Floral, Minimal), a colour palette per template, fonts that render Khmer well, and the look of the admin dashboard.
 - **Font candidates to test:** Google Fonts such as Kantumruy Pro, Battambang, Moul and Noto Serif Khmer. Check Khmer rendering on real phones before choosing.
 - **Decision needed:** style preferences for each template.
+- **Done for the admin only:** colours, type and component rules are in `frontend/DESIGN.md` (teal primary, Kantumruy Pro for Khmer and Latin). These were chosen as defaults to unblock the scaffold and can be changed. Template palettes and layouts are still open.
 
 ### 17.6 Business terms to define before launch
 

@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Admin design tokens. Template palettes are separate and not decided yet. */
+:root {
+  --ink: #1f2536;
+  --muted: #5b6475;
+  --paper: #f6f7f9;
+  --surface: #ffffff;
+  --line: #dde1e8;
+
+  --primary: #0f6b6e;
+  --primary-hover: #0b5558;
+  --primary-soft: #e3f1f1;
+
+  --gold: #7a5614;
+  --gold-soft: #f6eacb;
+
+  --danger: #b3261e;
+  --danger-soft: #fbe9e7;
+  --success: #1b6b43;
+  --success-soft: #e2f3ea;
+
+  --neutral-soft: #e9ecf1;
+  --neutral-text: #3c4456;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Khmer script needs more vertical room than Latin. */
+  :lang(km) {
+    line-height: 1.85;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

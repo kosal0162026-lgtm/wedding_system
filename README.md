@@ -3,7 +3,7 @@
 One platform for many weddings. A Super Admin creates and manages invitations for each couple. Guests open a public link; Pro weddings get a personal link per guest.
 
 - **Backend:** Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL
-- **Frontend:** Next.js, TypeScript, Tailwind CSS (not built yet, see [Project status](#project-status))
+- **Frontend:** Next.js, TypeScript, Tailwind CSS (scaffold written, see [Project status](#project-status))
 - **Photos:** Cloudinary (optional)
 
 The full product plan is in [`digital-wedding-invitation-mvp-plan.md`](digital-wedding-invitation-mvp-plan.md). The visual design notes are in [`Frontend Design.md`](Frontend%20Design.md).
@@ -14,7 +14,7 @@ The full product plan is in [`digital-wedding-invitation-mvp-plan.md`](digital-w
 |---|---|
 | Backend foundation (config, DB, models, Alembic) | Done |
 | Backend APIs (auth, templates, weddings, guests, public, uploads) | Written, with a test suite |
-| Frontend scaffold and design system | Not started (empty folders only) |
+| Frontend scaffold and design system | Written, not yet run. Admin sign-in and stats screen included |
 | Public invitation pages and templates | Not started |
 
 Until the frontend exists, you can run and try the whole backend through its built-in API docs.
@@ -36,7 +36,7 @@ System Wedding/
 │   ├── tests/
 │   ├── .env.example
 │   └── requirements*.txt
-├── frontend/               # Next.js app (to be scaffolded)
+├── frontend/               # Next.js app (scaffold written; design notes in DESIGN.md)
 └── digital-wedding-invitation-mvp-plan.md
 ```
 
@@ -157,20 +157,31 @@ All routes start with `/api/v1`. Errors always look like `{"error": {"code": "..
 | Uploads | `POST /admin/uploads/sign` | Admin |
 | Public | `GET /public/weddings/{slug}`, `GET /public/guests/{token}` | Public, published weddings only |
 
-## Frontend setup (when it is built)
+## Frontend setup
 
-The `frontend/` folder only has empty directories right now. The next development step is to scaffold Next.js, TypeScript and Tailwind there. After that, setup will look like this:
+Start the backend first (see above), then in a second PowerShell window:
 
 ```powershell
 cd "C:\Project\working\System Wedding\frontend"
 npm install
-Copy-Item .env.example .env.local   # point it at the API, e.g. http://localhost:8000
+Copy-Item .env.example .env.local   # API_URL, default http://localhost:8000
 npm run dev                          # http://localhost:3000
 ```
 
 Planned pages: `/admin` (dashboard), `/admin/weddings`, `/admin/weddings/[id]/guests`, `/w/[slug]` (Normal invitation), `/g/[token]` (Pro guest invitation).
 
-This section will be updated once the frontend exists.
+Open <http://localhost:3000>. It redirects to `/admin`, where you sign in with the Super Admin from the seed step and see the invitation counts. If you see "Can't reach the API", the backend is not running on `API_URL`.
+
+The browser only talks to the Next.js server. It forwards `/api/v1/*` to the backend (see `frontend/next.config.mjs`), so the login cookie works without CORS settings. In production, set `API_URL` on the frontend host to your backend's address.
+
+Useful commands:
+
+```powershell
+npm run typecheck   # TypeScript check without building
+npm run build       # production build
+```
+
+The admin colours, type and component rules are in `frontend/DESIGN.md`.
 
 ## Photo upload (Cloudinary, optional)
 
