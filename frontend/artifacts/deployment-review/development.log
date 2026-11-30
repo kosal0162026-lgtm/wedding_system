@@ -1,0 +1,21 @@
+   ▲ Next.js 15.5.28
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.10.140:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 1801ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 2.9s (549 modules)
+ GET /login 200 in 3772ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.6s (1550 modules)
+ ○ Compiling /_error ...
+ GET / 500 in 8710ms
+ ✓ Compiled /_not-found in 3.9s (1918 modules)
+ GET / 404 in 3575ms
+ GET / 500 in 290ms
+ GET / 500 in 282ms
+ GET / 500 in 333ms
+ GET / 500 in 334ms
+ GET / 500 in 287ms

@@ -1,0 +1,16 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[5].use[3]!./src/components/share/share-preview.module.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************/
+.share-preview_editor__SpiGr { margin: 24px 0; border: 1px solid #e3d9d2; border-radius: 12px; background: #fffefa; color: #493b38; font-family: var(--public-body),"Segoe UI",sans-serif; }
+.share-preview_heading__eGL_I { display: flex; justify-content: space-between; gap: 16px; align-items: center; width: 100%; padding: 20px; border: 0; background: transparent; text-align: left; font: inherit; cursor: pointer; }
+.share-preview_heading__eGL_I strong { display: block; padding-block: .2em; font-size: 15px; line-height: 2; font-weight: 600; }.share-preview_heading__eGL_I small { display: block; color: #766966; font-size: 12px; line-height: 1.9; }
+.share-preview_heading__eGL_I > span:last-child { font-size: 24px; }.share-preview_body__KzF9G { padding: 0 20px 22px; }.share-preview_body__KzF9G > p { font-size: 13px; line-height: 2; margin: 14px 0; }
+.share-preview_sample__bCs_B { display: grid; gap: 6px; margin-top: 16px; font-size: 13px; }.share-preview_sample__bCs_B input { min-width: 0; width: 100%; border: 1px solid #d9cdc5; border-radius: 8px; padding: 10px 12px; font: inherit; font-size: 16px; line-height: 2; }
+.share-preview_actions__tBHLU { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }.share-preview_actions__tBHLU button { font: inherit; font-size: 12px; min-height: 44px; line-height: 2; padding: 8px 13px; }
+.share-preview_body__KzF9G > small { display: block; margin-top: 12px; font-size: 11px; line-height: 1.9; color: #766966; }.share-preview_error__r8Mw_ { color: #9b3c32; }
+.share-preview_file__RSPyQ { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.share-preview_modes__KEw16 { border: 0; padding: 0; margin: 16px 0; }
+.share-preview_modes__KEw16 > label { display: flex; align-items: flex-start; gap: 12px; padding: 12px; border: 1px solid #e3d9d2; border-radius: 8px; margin: 8px 0; cursor: pointer; }
+.share-preview_modes__KEw16 strong, .share-preview_modes__KEw16 small { display: block; line-height: 1.8; }
+.share-preview_modes__KEw16 small { color: #766966; }
+

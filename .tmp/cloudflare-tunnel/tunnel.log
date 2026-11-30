@@ -1,0 +1,55 @@
+{"level":"info","time":"2026-11-06T07:11:53Z","message":"Thank you for trying Cloudflare Tunnel. Doing so, without a Cloudflare account, is a quick way to experiment and try it out. However, be aware that these account-less Tunnels have no uptime guarantee, are subject to the Cloudflare Online Services Terms of Use (https://www.cloudflare.com/website-terms/), and Cloudflare reserves the right to investigate your use of Tunnels for violations of such terms. If you intend to use Tunnels in production you should use a pre-created named tunnel by following: https://developers.cloudflare.com/cloudflare-one/connections/connect-apps"}
+{"level":"info","time":"2026-11-06T07:11:53Z","message":"Requesting new quick Tunnel on trycloudflare.com..."}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"+--------------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"|  Your quick Tunnel has been created! Visit it at (it may take some time to be reachable):  |"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"|  https://bio-finest-harper-eternal.trycloudflare.com                                       |"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"+--------------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"Cannot determine default configuration path. No file [config.yml config.yaml] in [~/.cloudflared ~/.cloudflare-warp ~/cloudflare-warp]"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"Version 2026.10.7 (Checksum 2493dbc168923bb3e59e5e7716f71deced92992eea9acd6e9d74f84ac7751343)"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"GOOS: windows, GOVersion: go1.27.3, GoArch: amd64"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"Settings: map[ha-connections:1 logfile:C:/Project/working/System_Wedding/.tmp/cloudflare-tunnel/tunnel.log no-autoupdate:true protocol:quic url:http://localhost:3000]"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"cloudflared will not automatically update on Windows systems."}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"Generated Connector ID: 9dcb2671-ff50-4d34-bbb9-debc4043531d"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"Initial protocol quic"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"ICMP proxy will use 192.168.2.200 as source for IPv4"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"ICMP proxy will use fe80::3162:792d:fade:da8c in zone Wi-Fi as source for IPv6"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"cloudflared does not support loading the system root certificate pool on Windows. Please use --origin-ca-pool <PATH> to specify the path to the certificate pool"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"ICMP proxy will use 192.168.2.200 as source for IPv4"}
+{"level":"info","event":0,"ip":"198.41.200.53","connIndex":0,"time":"2026-11-06T07:11:56Z","message":"Tunnel connection curve preferences: [X25519MLKEM768 CurveID(65074) CurveP256]"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"ICMP proxy will use fe80::3162:792d:fade:da8c in zone Wi-Fi as source for IPv6"}
+{"level":"info","time":"2026-11-06T07:11:56Z","message":"Starting metrics server on 127.0.0.1:20241/metrics"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"+-------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|                               CONNECTIVITY PRE-CHECKS                               |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"+-------------------------------------------------------------------------------------+"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  COMPONENT         TARGET                     STATUS  DETAILS                       |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  DNS Resolution    region1.v2.argotunnel.com  PASS    DNS Resolved successfully     |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  DNS Resolution    region2.v2.argotunnel.com  PASS    DNS Resolved successfully     |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  UDP Connectivity  region1.v2.argotunnel.com  PASS    QUIC connection successful    |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  UDP Connectivity  region2.v2.argotunnel.com  PASS    QUIC connection successful    |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  TCP Connectivity  region1.v2.argotunnel.com  PASS    HTTP/2 connection successful  |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  TCP Connectivity  region2.v2.argotunnel.com  PASS    HTTP/2 connection successful  |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  Cloudflare API    api.cloudflare.com:443     PASS    API is reachable              |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|                                                                                     |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"|  SUMMARY: Environment is healthy. cloudflared will use 'quic' as primary protocol.  |"}
+{"level":"info","time":"2026-11-06T07:11:57Z","message":"+-------------------------------------------------------------------------------------+"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","component":"DNS Resolution","target":"region1.v2.argotunnel.com","status":"pass","details":"DNS Resolved successfully","time":"2026-11-06T07:11:57Z","message":"precheck"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","component":"DNS Resolution","target":"region2.v2.argotunnel.com","status":"pass","details":"DNS Resolved successfully","time":"2026-11-06T07:11:57Z","message":"precheck"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","component":"UDP Connectivity","target":"region1.v2.argotunnel.com","status":"pass","details":"QUIC connection successful","time":"2026-11-06T07:11:57Z","message":"precheck"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","component":"UDP Connectivity","target":"region2.v2.argotunnel.com","status":"pass","details":"QUIC connection successful","time":"2026-11-06T07:11:57Z","message":"precheck"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","component":"TCP Connectivity","target":"region1.v2.argotunnel.com","status":"pass","details":"HTTP/2 connection successful","time":"2026-11-06T07:11:57Z","message":"precheck"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","component":"TCP Connectivity","target":"region2.v2.argotunnel.com","status":"pass","details":"HTTP/2 connection successful","time":"2026-11-06T07:11:57Z","message":"precheck"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","component":"Cloudflare API","target":"api.cloudflare.com:443","status":"pass","details":"API is reachable","time":"2026-11-06T07:11:57Z","message":"precheck"}
+{"level":"info","run_id":"6e153208-4548-4888-823c-eaec14b802c5","hard_fail":false,"suggested_protocol":"quic","time":"2026-11-06T07:11:57Z","message":"precheck complete"}
+{"level":"info","event":0,"connection":"d266b4a0-184f-4941-9959-e042ccd374d9","connIndex":0,"location":"hkg08","ip":"198.41.200.53","protocol":"quic","time":"2026-11-06T07:11:57Z","message":"Registered tunnel connection"}
+{"level":"error","event":1,"connIndex":0,"originService":"http://localhost:3000","ingressRule":0,"error":"Incoming request ended abruptly: context canceled","time":"2026-11-06T07:58:36Z"}
+{"level":"error","event":0,"ip":"198.41.200.53","connIndex":0,"error":"Incoming request ended abruptly: context canceled","type":"http","dest":"https://bio-finest-harper-eternal.trycloudflare.com/admin?view=weddings","time":"2026-11-06T07:58:36Z","message":"Request failed"}
+{"level":"error","event":1,"connIndex":0,"originService":"http://localhost:3000","ingressRule":0,"error":"Incoming request ended abruptly: context canceled","time":"2026-11-06T08:14:49Z"}
+{"level":"error","event":0,"ip":"198.41.200.53","connIndex":0,"error":"Incoming request ended abruptly: context canceled","type":"http","dest":"https://bio-finest-harper-eternal.trycloudflare.com/g/hy62uOIQ0N-QmonUmm4crYF7HAjP0Rf8xZ6qvO9Pfoo","time":"2026-11-06T08:14:49Z","message":"Request failed"}
+{"level":"error","event":1,"connIndex":0,"originService":"http://localhost:3000","ingressRule":0,"error":"stream 3633 canceled by remote with error code 0","time":"2026-11-06T08:40:12Z"}
+{"level":"error","event":0,"ip":"198.41.200.53","connIndex":0,"error":"stream 3633 canceled by remote with error code 0","type":"http","dest":"https://bio-finest-harper-eternal.trycloudflare.com/g/OLPqygZZs43Dw3QBbbAhmyLYD4FTpEiAfY_CBxr4sWc/preview-image?v=9774f4492f7d2d88b781b8406d4e51b9","time":"2026-11-06T08:40:12Z","message":"Request failed"}
+{"level":"info","time":"2026-11-06T10:29:20Z","message":"Initiating graceful shutdown due to signal terminated ..."}
+{"level":"info","event":0,"ip":"198.41.200.53","connIndex":0,"time":"2026-11-06T10:29:20Z","message":"Retrying connection in up to 2s"}
+{"level":"error","connIndex":0,"time":"2026-11-06T10:29:20Z","message":"Connection terminated"}
+{"level":"error","time":"2026-11-06T10:29:20Z","message":"no more connections active and exiting"}
+{"level":"info","time":"2026-11-06T10:29:20Z","message":"Tunnel server stopped"}
+{"level":"info","time":"2026-11-06T10:29:20Z","message":"Metrics server stopped"}

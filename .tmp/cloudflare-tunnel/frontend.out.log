@@ -1,0 +1,61 @@
+   ▲ Next.js 15.5.28
+   - Local:        http://127.0.0.1:3000
+   - Network:      http://127.0.0.1:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 2.1s
+ ○ Compiling /login ...
+ ✓ Compiled /login in 864ms (549 modules)
+ GET /login 200 in 1318ms
+ GET /login 200 in 105ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 2.1s (1723 modules)
+ GET /admin 200 in 2590ms
+ GET /admin?view=weddings 200 in 78ms
+ ○ Compiling /admin/weddings/[id]/guests ...
+ ✓ Compiled /admin/weddings/[id]/guests in 778ms (1737 modules)
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 1620ms
+ ○ Compiling /g/[token] ...
+ ✓ Compiled /g/[token] in 630ms (1754 modules)
+ GET /g/0Zo6GeK2hSu8hxgNrbbV-kZefPEKSemqHzarv3nNltU 200 in 1975ms
+ ○ Compiling /g/[token]/preview-image ...
+ ✓ Compiled /g/[token]/preview-image in 627ms (1772 modules)
+ GET /g/0Zo6GeK2hSu8hxgNrbbV-kZefPEKSemqHzarv3nNltU/preview-image?v=dcd8f529b075ce11bd7187a3b0896b50 200 in 2335ms
+ ○ Compiling / ...
+ ✓ Compiled / in 780ms (1785 modules)
+ GET / 200 in 1285ms
+ GET / 200 in 89ms
+ GET / 200 in 102ms
+ GET / 200 in 108ms
+ GET / 200 in 91ms
+ GET /login 200 in 99ms
+ GET /admin 200 in 129ms
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 112ms
+ GET / 200 in 199ms
+ GET /login 200 in 74ms
+ GET /admin 200 in 73ms
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 101ms
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 98ms
+ GET /login 200 in 45ms
+ ○ Compiling /couple ...
+ ✓ Compiled /couple in 2.8s (1777 modules)
+ GET /couple 200 in 3467ms
+ ✓ Compiled in 747ms (859 modules)
+ GET /login 200 in 302ms
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 264ms
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 59ms
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 56ms
+ GET /admin/weddings/67005520-74b2-4ab0-8473-aea144a16bde/guests 200 in 72ms
+ ✓ Compiled /g/[token] in 200ms (928 modules)
+ GET /g/XpGrF5_wRuc6SPCpGyylezb22ok_Y8q8wFNcr_0C-gs 200 in 1060ms
+ ✓ Compiled /g/[token]/preview-image in 224ms (945 modules)
+ GET /g/XpGrF5_wRuc6SPCpGyylezb22ok_Y8q8wFNcr_0C-gs/preview-image?v=841f80fe973770529a48db6fad06ab39 200 in 1115ms
+ GET /g/XPax7fupYoyhenHM9kfPUyriCjrMD4LE-fSwJ9dM0v4 200 in 430ms
+ GET /g/XPax7fupYoyhenHM9kfPUyriCjrMD4LE-fSwJ9dM0v4/preview-image?v=5d32b63b5d6f0d939543e87a0a9c2396 200 in 590ms
+ GET /g/ptG-7GVS-kufbYSg4cZBC0PmXLxS2bcD1d7sP32I4b0 200 in 81ms
+ GET /g/ptG-7GVS-kufbYSg4cZBC0PmXLxS2bcD1d7sP32I4b0/preview-image?v=d87416dc76cdbd505c05b9b5c6ac926e 200 in 642ms
+ GET /g/6v9euKUk_CjB66y47gvWN4PwBsM2zRH_iWjX2gKLGAI 200 in 117ms
+ GET /g/6v9euKUk_CjB66y47gvWN4PwBsM2zRH_iWjX2gKLGAI/preview-image?v=6dfe2ccfad4db28bad9e8ae67369a3ac 200 in 579ms
+ GET /g/2IFnZOHOju88Dm09MyfK6Zhx7hjgh0w3DPgrhPj25Q4 200 in 108ms
+ GET /g/2IFnZOHOju88Dm09MyfK6Zhx7hjgh0w3DPgrhPj25Q4/preview-image?v=8e07ceda5a8ff98569f7e042ebcad2e5 200 in 636ms

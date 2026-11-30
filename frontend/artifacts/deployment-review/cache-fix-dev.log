@@ -1,0 +1,48 @@
+   ▲ Next.js 15.5.28
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.10.140:3000
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Ready in 1739ms
+ ○ Compiling / ...
+ ✓ Compiled / in 14.2s (1666 modules)
+ GET / 200 in 14094ms
+ GET / 200 in 14217ms
+ GET / 200 in 15913ms
+ GET / 200 in 1367ms
+ GET / 200 in 1368ms
+ ○ Compiling /template/blue_invitation ...
+ ✓ Compiled /template/blue_invitation in 2.7s (1567 modules)
+ GET /template/blue_invitation 200 in 4151ms
+ GET / 200 in 944ms
+ GET / 200 in 947ms
+ ○ Compiling /template/pink_invitation ...
+ ✓ Compiled /template/pink_invitation in 616ms (1560 modules)
+ GET /template/pink_invitation 200 in 1247ms
+ ○ Compiling /template/crimson_invitation ...
+ ✓ Compiled /template/crimson_invitation in 634ms (1567 modules)
+ GET /template/crimson_invitation 200 in 1501ms
+ ○ Compiling /login ...
+ ✓ Compiled /login in 753ms (1582 modules)
+ GET /login 200 in 1166ms
+ GET / 200 in 408ms
+ GET / 200 in 173ms
+ GET / 200 in 235ms
+ GET / 200 in 215ms
+ GET / 200 in 176ms
+ GET / 200 in 136ms
+ GET /template/blue_invitation 200 in 336ms
+ GET /template/pink_invitation 200 in 228ms
+ GET /template/crimson_invitation 200 in 244ms
+ GET /login 200 in 51ms
+ GET / 200 in 158ms
+ GET / 200 in 248ms
+ GET /login 200 in 74ms
+ GET /login 200 in 65ms
+ ○ Compiling /admin ...
+ ✓ Compiled /admin in 2.8s (1597 modules)
+ GET /admin 200 in 3805ms
+ GET / 200 in 1069ms
+ GET /login 200 in 254ms
+ GET / 200 in 210ms
