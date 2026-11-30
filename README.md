@@ -222,3 +222,6 @@ Without these keys the endpoint returns `503 uploads_not_configured`, and everyt
 | `403 csrf_failed` on a write | Send the `csrf_token` from login in the `X-CSRF-Token` header |
 | `503 uploads_not_configured` | Add the Cloudinary keys, or ignore if you do not need photo upload |
 | PowerShell will not activate the venv | `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` |
+
+
++test
